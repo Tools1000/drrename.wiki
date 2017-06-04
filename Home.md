@@ -1,1 +1,1 @@
-[[Renaming Strategies|Renaming-Stragegies]]
+[[Renaming Stragegies|Renaming-Stragegies]]

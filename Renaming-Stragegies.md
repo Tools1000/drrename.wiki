@@ -15,3 +15,4 @@ Here, the regex `.+(_.+)` is used to match the last, long hash-string at the end
 **The full regex is matched, but only the string in brackets is replaced!**
 
 ![alt text](screenshots/rename-regex-01.png)
+![alt text](screenshots/rename-regex-03.png)
